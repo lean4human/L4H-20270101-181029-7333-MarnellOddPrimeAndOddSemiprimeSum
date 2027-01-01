@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "605c7ff07c117b3a8a392d3acd6d5152774e77c35f6d426335980e585085c22e",
-      "source": {
-        "revision": "d758a1e54b9ccf286665f46fdec61b1d2e8f77da",
-        "path": "README.md",
-        "sha256": "c4150c2dd2dfdad2da5e526c7d9de4c08ed2b1d62d410def3a7235eec74269c9",
-        "authors": [
-          "Geoffrey Marnell"
-        ],
-        "locator": "Open Problem Garden 37404, highlighted conjecture, sole sentence",
-        "prior_credit": "The Garden credits Geoffrey Marnell and cites his article Ten Prime Conjectures. The post is by princeps. Charles R. Greathouse IV points out the distinction from the theorem of Jingrun Chen in the discussion. The later results of Li and Shen and of Guo and coauthors still permit a prime remainder."
-      },
       "reading": {
         "en": {
           "statement": "Can every even integer $n>10$ be written as $n=p+qr$ with $p,q,r$ odd primes, allowing repetitions?",
@@ -35,7 +23,43 @@
           "title": "Marnell 的奇素数与奇半素数之和猜想",
           "value": "余项为素数的表示已经可以满足整体形式的陈氏定理。这道题追问，超过给定门槛后，能否总找到余项恰为半素数的表示。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Ten is excluded. The smallest input is twelve. A factor of two would make the product even. No ordering of the three primes is assumed.",
+        "correspondence": {
+          "conclusion": "There is an odd prime summand whose complement is a product of exactly two odd primes.",
+          "correspondence": "A product of two primes is odd exactly when both prime factors are odd. Naming both factors permits equal primes without an extra case. Natural numbers cover the full range because the lower bound is positive.",
+          "definitions": "An odd semiprime is a product of exactly two odd primes counted with multiplicity. A prime square is allowed. A lone prime cannot serve as the product.",
+          "hypotheses": "Even natural numbers strictly above ten. Primes can repeat both within the product and across the sum.",
+          "reviewer": "site-review-et90kXZHg1H5knS5aTpWAXqyweMczxbFz95k1WYmae8",
+          "scope": "Ten is excluded. The smallest input is twelve. A factor of two would make the product even. No ordering of the three primes is assumed.",
+          "source_statement": "Can every even integer $n>10$ be written as $n=p+qr$ with $p,q,r$ odd primes, allowing repetitions?"
+        },
+        "dependencies": "Natural numbers, primality, parity, addition and multiplication.",
+        "domains": "Even natural numbers strictly above ten. Primes can repeat both within the product and across the sum.",
+        "evidence": {
+          "audit_sha256": "0bbe673cd858cc2722f820156a8263664e3bd555ff55595d4905bca5949ab76a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c76ae3b4863992f713fc05d943259e15ed59b61f70482e0e81e2fe70ecfbd6e7"
+        },
+        "nonvacuity": "Twelve equals three plus three times three. Requiring different factors would exclude this first input since the least product of two different odd primes is fifteen.",
+        "preparer": "site-publication-d758a1e54b9ccf286665f46fdec61b1d2e8f77da",
+        "reviewer": "site-review-et90kXZHg1H5knS5aTpWAXqyweMczxbFz95k1WYmae8",
+        "source_sha256": "c4150c2dd2dfdad2da5e526c7d9de4c08ed2b1d62d410def3a7235eec74269c9",
+        "target_digest": "605c7ff07c117b3a8a392d3acd6d5152774e77c35f6d426335980e585085c22e"
+      },
+      "source": {
+        "authors": [
+          "Geoffrey Marnell"
+        ],
+        "locator": "Open Problem Garden 37404, highlighted conjecture, sole sentence",
+        "path": "README.md",
+        "prior_credit": "The Garden credits Geoffrey Marnell and cites his article Ten Prime Conjectures. The post is by princeps. Charles R. Greathouse IV points out the distinction from the theorem of Jingrun Chen in the discussion. The later results of Li and Shen and of Guo and coauthors still permit a prime remainder.",
+        "revision": "d758a1e54b9ccf286665f46fdec61b1d2e8f77da",
+        "sha256": "c4150c2dd2dfdad2da5e526c7d9de4c08ed2b1d62d410def3a7235eec74269c9"
+      },
+      "state": "ready",
+      "target_digest": "605c7ff07c117b3a8a392d3acd6d5152774e77c35f6d426335980e585085c22e"
     }
   }
 }

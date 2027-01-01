@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "greater than $10$",
+      "id": "threshold",
+      "lean_fragment": "10 < n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "even number",
+      "id": "even",
+      "lean_fragment": "Even n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "odd prime number",
+      "id": "prime",
+      "lean_fragment": "p.Prime ∧ Odd p",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "odd semiprime",
+      "id": "factors",
+      "lean_fragment": "q.Prime ∧ Odd q ∧ r.Prime ∧ Odd r",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the sum",
+      "id": "sum",
+      "lean_fragment": "n = p + q * r",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-d758a1e54b9ccf286665f46fdec61b1d2e8f77da",
+  "reading": {
+    "en": {
+      "contribution": "A representation with a prime remainder may satisfy the global Chen theorem. This question asks whether a representation with a composite remainder always exists above the stated cutoff.",
+      "credit": "The Garden credits Geoffrey Marnell and cites his article Ten Prime Conjectures. The post is by princeps. Charles R. Greathouse IV points out the distinction from the theorem of Jingrun Chen in the discussion. The later results of Li and Shen and of Guo and coauthors still permit a prime remainder.",
+      "motivation": "The first eligible integer uses a repeated factor. Larger even integers may have many representations as sums of two primes without giving the requested factorization.",
+      "statement": "Can every even integer $n>10$ be written as $n=p+qr$ with $p,q,r$ odd primes, allowing repetitions?",
+      "title": "Marnell’s conjecture on sums of an odd prime and an odd semiprime"
+    },
+    "zh": {
+      "contribution": "余项为素数的表示已经可以满足整体形式的陈氏定理。这道题追问，超过给定门槛后，能否总找到余项恰为半素数的表示。",
+      "credit": "题园将猜想归于 Geoffrey Marnell，引用其文章《Ten Prime Conjectures》。帖子由 princeps 发布。Charles R. Greathouse IV 在讨论中指出了它和陈景润定理的区别。Li 与 Shen 以及 Guo 等人的后续结果仍允许余项为素数。",
+      "motivation": "第一个符合条件的偶数就需要重复的因子。即使较大的偶数有许多种分成两个素数的办法，这些分法也没有直接给出所需的分解。",
+      "statement": "每个大于 $10$ 的偶整数 $n$ 都能写成 $n=p+qr$ 吗？其中 $p,q,r$ 都是奇素数，允许重复。",
+      "title": "Marnell 的奇素数与奇半素数之和猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20270101-181029-7333-MarnellOddPrimeAndOddSemiprimeSum",
+  "review_scope": {
+    "boundary_cases": "Ten is excluded. The smallest input is twelve. A factor of two would make the product even. No ordering of the three primes is assumed.",
+    "correspondence": {
+      "conclusion": "There is an odd prime summand whose complement is a product of exactly two odd primes.",
+      "correspondence": "A product of two primes is odd exactly when both prime factors are odd. Naming both factors permits equal primes without an extra case. Natural numbers cover the full range because the lower bound is positive.",
+      "definitions": "An odd semiprime is a product of exactly two odd primes counted with multiplicity. A prime square is allowed. A lone prime cannot serve as the product.",
+      "hypotheses": "Even natural numbers strictly above ten. Primes can repeat both within the product and across the sum.",
+      "reviewer": "site-review-et90kXZHg1H5knS5aTpWAXqyweMczxbFz95k1WYmae8",
+      "scope": "Ten is excluded. The smallest input is twelve. A factor of two would make the product even. No ordering of the three primes is assumed.",
+      "source_statement": "Can every even integer $n>10$ be written as $n=p+qr$ with $p,q,r$ odd primes, allowing repetitions?"
+    },
+    "dependencies": "Natural numbers, primality, parity, addition and multiplication.",
+    "domains": "Even natural numbers strictly above ten. Primes can repeat both within the product and across the sum.",
+    "nonvacuity": "Twelve equals three plus three times three. Requiring different factors would exclude this first input since the least product of two different odd primes is fifteen.",
+    "preparer": "site-publication-d758a1e54b9ccf286665f46fdec61b1d2e8f77da",
+    "reviewer": "site-review-et90kXZHg1H5knS5aTpWAXqyweMczxbFz95k1WYmae8",
+    "source_sha256": "c4150c2dd2dfdad2da5e526c7d9de4c08ed2b1d62d410def3a7235eec74269c9",
+    "target_digest": "605c7ff07c117b3a8a392d3acd6d5152774e77c35f6d426335980e585085c22e"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Geoffrey Marnell"
+    ],
+    "locator": "Open Problem Garden 37404, highlighted conjecture, sole sentence",
+    "path": "README.md",
+    "prior_credit": "The Garden credits Geoffrey Marnell and cites his article Ten Prime Conjectures. The post is by princeps. Charles R. Greathouse IV points out the distinction from the theorem of Jingrun Chen in the discussion. The later results of Li and Shen and of Guo and coauthors still permit a prime remainder.",
+    "revision": "d758a1e54b9ccf286665f46fdec61b1d2e8f77da",
+    "sha256": "c4150c2dd2dfdad2da5e526c7d9de4c08ed2b1d62d410def3a7235eec74269c9"
+  },
+  "source_digest": "c4150c2dd2dfdad2da5e526c7d9de4c08ed2b1d62d410def3a7235eec74269c9",
+  "sources": {
+    "README.md": {
+      "sha256": "c4150c2dd2dfdad2da5e526c7d9de4c08ed2b1d62d410def3a7235eec74269c9"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\nimport Mathlib.Algebra.Ring.Parity\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, 10 < n → Even n →\n    ∃ p q r : ℕ, p.Prime ∧ Odd p ∧ q.Prime ∧ Odd q ∧ r.Prime ∧ Odd r ∧\n      n = p + q * r\n",
+    "state": "preparing",
+    "target_digest": "605c7ff07c117b3a8a392d3acd6d5152774e77c35f6d426335980e585085c22e"
+  },
+  "target_id": "proposition"
+}

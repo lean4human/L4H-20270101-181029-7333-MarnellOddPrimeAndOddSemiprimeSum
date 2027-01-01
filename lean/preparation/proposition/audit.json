@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Ten itself is excluded and twelve is the first included even input, with the representation three plus nine.",
+      "clause": "threshold",
+      "conclusion": "Only the input numbers beyond the stated bound need a representation.",
+      "definitions": "Strictly greater than ten has the same meaning on naturals and on the positive integers of the conjecture.",
+      "dependencies": "Only the ordinary order on natural numbers is needed for the threshold comparison.",
+      "hypotheses": "The implication requires a strict inequality before applying the evenness test.",
+      "nonvacuity": "Twelve and infinitely many larger even numbers satisfy this guard.",
+      "quantifiers": "The threshold is imposed on every quantified natural input, independently of the three witnesses.",
+      "scope_and_credit": "The numerical threshold follows the sole highlighted Garden sentence by Marnell.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first integer above ten is eleven, which is odd and therefore outside the domain.",
+      "clause": "even",
+      "conclusion": "Every even integer in the requested domain receives the same existential conclusion.",
+      "definitions": "The Lean predicate Even on naturals expresses divisibility by two in the additive form of doubling.",
+      "dependencies": "Only the imported parity predicate for naturals is used to restrict the domain.",
+      "hypotheses": "No congruence beyond evenness is imposed and no prime representation is assumed.",
+      "nonvacuity": "Twelve is an even input satisfying the threshold. Both residue classes of even inputs modulo four are represented in the domain.",
+      "quantifiers": "For each large enough natural number, the proposition is asserted when that very number is even.",
+      "scope_and_credit": "The Garden says every even number. There is no density exception or further modulus restriction.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two is prime but fails the odd predicate. Three is both odd and prime and works at twelve.",
+      "clause": "prime",
+      "conclusion": "The first term really is an odd prime and the final equality places it additively.",
+      "definitions": "Natural primality and the odd predicate are conjoined on the same summand.",
+      "dependencies": "Natural primality and oddness are the only two predicates applied to the first witness.",
+      "hypotheses": "The first summand must be prime and odd. Neither distinctness nor a prescribed order relative to each factor is required.",
+      "nonvacuity": "At twelve the witness three plus three times three demonstrates that this clause has a genuine instance.",
+      "quantifiers": "One summand is chosen existentially for each eligible even input. It may vary with that input.",
+      "scope_and_credit": "The original conjecture requires an odd prime number as the first summand, with no restriction tied to later work.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At twelve the allowed product is nine. Requiring distinct prime factors would lose this valid first case.",
+      "clause": "factors",
+      "conclusion": "The product has exactly two prime factors counted with multiplicity, which excludes a prime remainder.",
+      "definitions": "A product of two odd primes is an odd semiprime. Conversely oddness of a product of two primes forces each factor to be odd.",
+      "dependencies": "The only needed facts are the product interpretation of semiprime and the parity of products of natural numbers.",
+      "hypotheses": "Both factors must be prime and odd. Equal factors are allowed and one cannot be a factor.",
+      "nonvacuity": "Three times three and three times five illustrate the square and distinct-factor cases, at inputs twelve and eighteen with first summand three.",
+      "quantifiers": "The two prime factors are quantified together with the first prime for the current even input.",
+      "scope_and_credit": "The Garden definition link permits squares. The distinction from Chen is correctly credited to the discussion and maintained in the two cited preprints.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Twelve equals three plus the product of three and three. The equality is literal and is not a congruence condition.",
+      "clause": "sum",
+      "conclusion": "The equation gives the complete representation of the input and leaves no additional choice of answer or modulus.",
+      "definitions": "Natural addition after multiplication represents the odd prime plus the odd semiprime with no integer-subtraction convention.",
+      "dependencies": "The defining proposition imports prime and parity definitions only. It has no hypothesis invoking a sieve estimate or a Goldbach assertion.",
+      "hypotheses": "The input threshold and parity appear before the witnesses and the six factor and parity tests apply jointly to them.",
+      "nonvacuity": "The triple of threes satisfies every conjunct at twelve. The requirement for all larger even integers remains a substantive conjecture.",
+      "quantifiers": "One simultaneous triple is required per even number. The equation uses exactly the existentially chosen witnesses.",
+      "scope_and_credit": "The exact sum is the Garden conjecture. The two-prime alternative in later work has not been imported as a permitted witness.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c76ae3b4863992f713fc05d943259e15ed59b61f70482e0e81e2fe70ecfbd6e7",
+  "repository": "lean4human/L4H-20270101-181029-7333-MarnellOddPrimeAndOddSemiprimeSum",
+  "reviewer_operation": "site-review-et90kXZHg1H5knS5aTpWAXqyweMczxbFz95k1WYmae8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The archived single assertion asks for one exact representation for each even input strictly greater than ten. The Lean file states its universal closure, its two guards and precisely three prime witnesses. Oddness of the product is equivalent to oddness of both factors, and the multiplicity convention requires no inequality.",
+  "source_digest": "c4150c2dd2dfdad2da5e526c7d9de4c08ed2b1d62d410def3a7235eec74269c9",
+  "target_id": "proposition"
+}
