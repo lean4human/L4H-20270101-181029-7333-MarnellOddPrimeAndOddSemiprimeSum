@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-181029-7333-MarnellOddPrimeAndOddSemiprimeSum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "605c7ff07c117b3a8a392d3acd6d5152774e77c35f6d426335980e585085c22e",
+      "source": {
+        "revision": "d758a1e54b9ccf286665f46fdec61b1d2e8f77da",
+        "path": "README.md",
+        "sha256": "c4150c2dd2dfdad2da5e526c7d9de4c08ed2b1d62d410def3a7235eec74269c9",
+        "authors": [
+          "Geoffrey Marnell"
+        ],
+        "locator": "Open Problem Garden 37404, highlighted conjecture, sole sentence",
+        "prior_credit": "The Garden credits Geoffrey Marnell and cites his article Ten Prime Conjectures. The post is by princeps. Charles R. Greathouse IV points out the distinction from the theorem of Jingrun Chen in the discussion. The later results of Li and Shen and of Guo and coauthors still permit a prime remainder."
+      },
+      "reading": {
+        "en": {
+          "statement": "Can every even integer $n>10$ be written as $n=p+qr$ with $p,q,r$ odd primes, allowing repetitions?",
+          "title": "Marnell’s conjecture on sums of an odd prime and an odd semiprime",
+          "value": "A representation with a prime remainder may satisfy the global Chen theorem. This question asks whether a representation with a composite remainder always exists above the stated cutoff."
+        },
+        "zh": {
+          "statement": "每个大于 $10$ 的偶整数 $n$ 都能写成 $n=p+qr$ 吗？其中 $p,q,r$ 都是奇素数，允许重复。",
+          "title": "Marnell 的奇素数与奇半素数之和猜想",
+          "value": "余项为素数的表示已经可以满足整体形式的陈氏定理。这道题追问，超过给定门槛后，能否总找到余项恰为半素数的表示。"
+        }
+      }
+    }
+  }
 }
